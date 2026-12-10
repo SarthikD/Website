@@ -55,7 +55,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="sm:col-span-2">
             <Link href="/" className="flex items-center gap-2 no-underline mb-6">
-              <img src="/logo.svg" alt="YOHOSys Logo" className="w-10 h-10 object-contain" />
+              <img src="/logo.svg" alt="YOHOSys logo" className="w-10 h-10 object-contain" />
               <span className="text-xl font-bold text-white">
                 YOHO<span className="text-primary-light">Sys</span>
               </span>

@@ -45,7 +45,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-[72px]">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 no-underline shrink-0">
-            <img src="/logo.svg" alt="YOHOSys Logo" className="w-10 h-10 object-contain" />
+            <img src="/logo.svg" alt="YOHOsys logo" className="w-10 h-10 object-contain" />
             <span className="text-lg font-bold text-foreground">
               YOHO<span className="gradient-text">Sys</span>
             </span>
@@ -112,7 +112,7 @@ export default function Navbar() {
               onClick={openBooking}
               className="btn-primary !py-2 !px-5 !text-sm no-underline"
             >
-              <span>Schedule Meeting</span>
+              <span className="whitespace-nowrap">Book a Free Consultation</span>
               <ArrowRight size={15} />
             </button>
           </div>
@@ -174,7 +174,7 @@ export default function Navbar() {
                 }}
                 className="btn-primary w-full justify-center mt-2 no-underline"
               >
-                <span>Schedule Meeting</span>
+                <span className="whitespace-nowrap">Book a Free Consultation</span>
                 <ArrowRight size={15} />
               </button>
             </div>

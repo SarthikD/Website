@@ -150,7 +150,7 @@ export default function ServicesPage() {
           <SectionHeading
             badge="Which Service Do I Need?"
             title='Start From the <span class="gradient-text">Problem You Have</span>'
-            subtitle="Pick the statement closest to your situation. If none fit, book a call and we will point you to the right team."
+            subtitle="Pick the statement closest to your situation. If none fit, book a free consultation and we will point you to the right team."
           />
           <div className="grid sm:grid-cols-2 gap-4 max-w-5xl mx-auto">
             {serviceFinder.map((item, i) => {

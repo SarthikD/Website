@@ -6,7 +6,12 @@ import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 import { BookingProvider } from "@/components/BookingProvider";
 import Script from "next/script";
-import { contact } from "@/data/company";
+import { company, contact } from "@/data/company";
+
+/** Site-wide positioning. Pages that set their own metadata override these. */
+const SITE_TITLE = "YOHOsys | Software Development, Cloud & DevOps Partner";
+const SITE_DESCRIPTION =
+  "YOHOsys helps startups and growing businesses build, scale and maintain digital products through full-stack engineering, mobile applications, backend integrations and reliable cloud infrastructure.";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -15,18 +20,16 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "YOHOSys | Build Beautiful Apps 10x Faster with FlutterFlow",
-  description:
-    "YOHOSys is a premier FlutterFlow development agency. We build cross-platform mobile and web apps for startups and enterprises 10x faster, up to 60% lower cost.",
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
   keywords:
-    "FlutterFlow agency, hire FlutterFlow developers, mobile app development, web app development, cross-platform apps, staff augmentation, FlutterFlow experts",
+    "software development company, full-stack development, mobile app development, backend and API development, AWS cloud services, DevOps services, Linux server administration, dedicated developers",
   openGraph: {
-    title: "YOHOSys | #1 FlutterFlow Development Agency in the US",
-    description:
-      "Build stunning cross-platform apps 10x faster. We combine FlutterFlow speed with senior-level engineering to deliver high-performance mobile and web solutions.",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     type: "website",
     locale: "en_US",
-    siteName: "YOHOSys",
+    siteName: company.name,
   },
   alternates: {
     canonical: 'https://yohosys.com',
@@ -61,10 +64,10 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              "name": "YOHOSys",
+              "name": company.name,
               "url": "https://yohosys.com",
               "logo": "https://yohosys.com/logo.svg",
-              "description": "YOHOSys is a premier FlutterFlow development agency. We build cross-platform mobile and web apps for startups and enterprises 10x faster.",
+              "description": SITE_DESCRIPTION,
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Tysons Corner",

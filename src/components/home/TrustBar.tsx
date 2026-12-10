@@ -1,32 +1,12 @@
 import FadeIn from '../FadeIn';
+import { verifiedFacts } from '@/data/company';
 
 /**
- * Proof points: only publish numbers the team can substantiate, and say what each one counts.
- * CONFIRM the values below before going live. Add verified review scores (e.g. Clutch, GoodFirms)
- * or certifications (e.g. AWS Partner) here once they exist; do not add placeholders.
+ * Proof points come from src/data/company.ts, the same verified facts shown on /about, so the two pages
+ * can never disagree. Add a figure there (with `verified: true`) rather than hard-coding one here.
+ * Add verified review scores (e.g. Clutch) or certifications (e.g. AWS Partner) once they exist; no placeholders.
  */
-const proofPoints = [
-  {
-    value: '10+',
-    label: 'Years in business',
-    definition: 'Of continuous client delivery, counted from our first engagement',
-  },
-  {
-    value: '100+',
-    label: 'Projects delivered',
-    definition: 'Web, mobile, backend and cloud projects shipped to production',
-  },
-  {
-    value: '98%',
-    label: 'Client satisfaction',
-    definition: 'Based on direct feedback from clients',
-  },
-  {
-    value: '10x',
-    label: 'Faster with AI',
-    definition: 'Using AI to automate tasks and improve efficiency',
-  },
-];
+const proofPoints = verifiedFacts;
 
 /**
  * Real client products from /portfolio, not placeholder logos.

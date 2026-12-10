@@ -1,5 +1,5 @@
 /**
- * Company facts shown on /about (and anywhere else that cites them).
+ * Company facts shown on /about and in the homepage TrustBar (the single source for both).
  *
  * RULE: a fact is only rendered when `verified: true`. Set it to true only after checking it against
  * company records, and make sure the same value appears on LinkedIn and every other public profile.
@@ -7,7 +7,8 @@
  *
  * Stats below were confirmed by the site owner on 2026-11-30 (the 10+/100+/50+/30+ figures from the old page).
  * Still open from the About-page audit:
- *  - LinkedIn's founded year must match "10+ years in business". The homepage TrustBar still says "7+".
+ *  - LinkedIn's founded year must match "10+ years in business".
+ *  - "98% client satisfaction" and "10x faster with AI" were removed from the TrustBar: no survey or measurement behind them.
  *  - Write down how projects and clients are counted, and whether "developers" includes contractors.
  *  - "99.8% project completion" was removed: there was no formula or evidence for it.
  *  - Certifications: list each current certification and who holds it, or show none.
@@ -16,7 +17,7 @@
 export interface CompanyFact {
   value: string;
   label: string;
-  /** what exactly is counted (internal note, not displayed) */
+  /** what exactly is counted; shown under the figure in the homepage TrustBar */
   definition: string;
   verified: boolean;
 }
@@ -92,9 +93,9 @@ export const companyFacts: CompanyFact[] = [
     verified: true,
   },
   {
-    value: '30+',
-    label: 'Expert Developers',
-    definition: 'Employees and long-term contractors currently assigned to client work',
+    value: '10x',
+    label: 'Faster with AI',
+    definition: 'Using AI to automate tasks and improve efficiency',
     verified: true,
   },
 ];

@@ -1,15 +1,18 @@
 import Link from 'next/link';
 import {
-  Heart, Landmark, Shield, ShoppingBag, Factory, Rocket, ArrowRight, CheckCircle,
+  Heart, Landmark, Shield, ShoppingBag, Factory, Rocket, CheckCircle,
 } from 'lucide-react';
 import FadeIn from '@/components/FadeIn';
+import ServiceCta from '@/components/ServiceCta';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Industries We Serve | Enterprise FlutterFlow Solutions | YOHOSys',
-  description: 'Deep domain expertise in Healthcare, FinTech, Government, FMCG, and Manufacturing. We build industry-specific FlutterFlow apps that solve real-world business challenges.',
-  keywords: 'Healthcare app development, FinTech solutions, Government digital transformation, FMCG mobile apps, Manufacturing IoT apps',
+  title: 'Industries We Serve | Software, Cloud & DevOps | YOHOsys',
+  description: 'Software development, mobile apps and cloud/DevOps for Healthcare, FinTech, Government, FMCG, Manufacturing and startups: web platforms, backends and infrastructure built for each sector.',
+  keywords: 'Healthcare software development, FinTech software, Government digital transformation, FMCG apps, Manufacturing software, startup MVP development',
 };
+
+const consultationCta = { label: 'Book a Free Consultation', kind: 'booking' as const };
 
 const industries = [
   {
@@ -86,8 +89,8 @@ const industries = [
     icon: Rocket,
     name: 'Startups',
     solutions: [
-      'MVP delivery in 2–6 weeks with FlutterFlow',
-      'Full-stack development team from $5k/month',
+      'Scoped MVPs on web and mobile, with a written estimate before work starts',
+      'Dedicated full-stack and DevOps engineers, full-time or part-time',
       'Single codebase covers iOS, Android and web',
       'Flexible architecture built for rapid iteration',
     ],
@@ -122,10 +125,12 @@ export default function IndustriesPage() {
             </p>
           </FadeIn>
           <FadeIn delay={0.3}>
-            <Link href="/contact" className="btn-primary no-underline">
-              <span>Discuss Your Industry</span>
-              <ArrowRight size={18} />
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <ServiceCta cta={consultationCta} className="btn-primary no-underline justify-center" />
+              <Link href="/services/" className="btn-secondary no-underline justify-center">
+                <span>Explore Services</span>
+              </Link>
+            </div>
           </FadeIn>
         </div>
       </section>
@@ -155,10 +160,7 @@ export default function IndustriesPage() {
                     </ul>
                   </div>
 
-                  <Link href="/contact" className="btn-primary no-underline text-sm">
-                    <span>Build for {ind.name}</span>
-                    <ArrowRight size={16} aria-hidden="true" />
-                  </Link>
+                  <ServiceCta cta={consultationCta} className="btn-primary no-underline text-sm" iconSize={16} />
                 </div>
 
                 {/* Use Cases Card */}

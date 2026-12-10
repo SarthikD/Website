@@ -331,7 +331,7 @@ export default function AboutPage() {
             <p className="text-muted max-w-2xl mx-auto mb-8">
               Tell us what you&apos;re building or running. We&apos;ll tell you honestly whether we&apos;re the right fit.
             </p>
-            <ServiceCta cta={{ label: "Let's Talk", kind: 'booking' }} className="btn-primary no-underline inline-flex" />
+            <ServiceCta cta={{ label: 'Book a Free Consultation', kind: 'booking' }} className="btn-primary no-underline inline-flex" />
           </FadeIn>
         </div>
       </section>
