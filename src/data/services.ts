@@ -185,7 +185,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Full-Stack Web Development',
     summary: 'Custom web platforms, portals and SaaS products built end to end with React, Next.js and Node.js.',
-    metaTitle: 'Full-Stack Web Development Services | React, Next.js & Node.js | YOHOsys',
+    metaTitle: 'Full-Stack Web Development Services | React, Next.js & Node.js | YOHOSys',
     metaDescription:
       'Custom web platforms, SaaS products and internal tools built with React, Next.js, Node.js and PostgreSQL. Frontend, backend, database and deployment from one team.',
     headline: 'Custom Web Platforms, Built End to End',
@@ -256,7 +256,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Mobile App Development',
     summary: 'iOS and Android apps built with Flutter or FlutterFlow, from first release through App Store updates.',
-    metaTitle: 'Mobile App Development Services | iOS, Android & Flutter | YOHOsys',
+    metaTitle: 'Mobile App Development Services | iOS, Android & Flutter | YOHOSys',
     metaDescription:
       'iOS and Android app development with Flutter and FlutterFlow: design, backend integrations, App Store and Google Play release, and post-launch support.',
     headline: 'iOS and Android Apps, From Idea to App Store',
@@ -327,7 +327,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Backend & API Development',
     summary: 'APIs, integrations, authentication, AI features and the server-side systems your apps depend on.',
-    metaTitle: 'Backend & API Development Services | Node.js, REST & GraphQL | YOHOsys',
+    metaTitle: 'Backend & API Development Services | Node.js, REST & GraphQL | YOHOSys',
     metaDescription:
       'API design, third-party integrations, authentication, databases, AI integrations and server-side systems built with Node.js, PostgreSQL, REST and GraphQL.',
     headline: 'APIs and Backend Systems Your Products Can Rely On',
@@ -412,7 +412,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'FlutterFlow Development',
     summary: 'FlutterFlow apps for MVPs and businesses, extended with custom Flutter code where needed.',
-    metaTitle: 'FlutterFlow Development Services | FlutterFlow Experts | YOHOsys',
+    metaTitle: 'FlutterFlow Development Services | FlutterFlow Experts | YOHOSys',
     metaDescription:
       'FlutterFlow app development for MVPs, internal tools and production apps: custom code, Firebase and Supabase backends, integrations and full code export.',
     headline: 'FlutterFlow Apps That Hold Up in Production',
@@ -479,7 +479,7 @@ export const services: ServiceDetail[] = [
     tier: 'supporting',
     title: 'UI/UX Design',
     summary: 'Research-based product design, prototypes and design systems, ready for development.',
-    metaTitle: 'UI/UX Design Services | Product Design & Prototyping | YOHOsys',
+    metaTitle: 'UI/UX Design Services | Product Design & Prototyping | YOHOSys',
     metaDescription:
       'UI/UX design for web and mobile products: user research, wireframes, Figma prototypes, design systems and developer-ready handoff.',
     headline: 'Product Design That Developers Can Build',
@@ -554,7 +554,7 @@ export const services: ServiceDetail[] = [
     tier: 'supporting',
     title: 'QA & Testing',
     summary: 'Manual and automated testing for web apps, mobile apps and APIs, before every release.',
-    metaTitle: 'QA & Software Testing Services | Test Automation | YOHOsys',
+    metaTitle: 'QA & Software Testing Services | Test Automation | YOHOSys',
     metaDescription:
       'Manual and automated QA for web apps, mobile apps and APIs: test planning, regression suites, performance testing and CI integration.',
     headline: 'Find the Bugs Before Your Users Do',
@@ -623,7 +623,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'AWS Cloud Services',
     summary: 'AWS architecture, migration, hosting, security and cost optimization, plus ongoing management.',
-    metaTitle: 'AWS Cloud Services | Architecture, Migration & Cost Optimization | YOHOsys',
+    metaTitle: 'AWS Cloud Services | Architecture, Migration & Cost Optimization | YOHOSys',
     metaDescription:
       'AWS architecture, migration, managed hosting, security reviews and cost optimization for startups and growing businesses, with ongoing AWS management.',
     headline: 'AWS Infrastructure That Is Secure, Documented and Sized Right',
@@ -700,7 +700,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'DevOps Services',
     summary: 'CI/CD, Docker, Kubernetes, Terraform and monitoring that make releases routine.',
-    metaTitle: 'DevOps Services | CI/CD, Docker, Kubernetes & Terraform | YOHOsys',
+    metaTitle: 'DevOps Services | CI/CD, Docker, Kubernetes & Terraform | YOHOSys',
     metaDescription:
       'DevOps consulting and implementation: CI/CD pipelines, Docker and Kubernetes, Terraform infrastructure as code, monitoring and release automation.',
     headline: 'Make Releases Routine, Not Risky',
@@ -771,7 +771,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Linux Server Administration',
     summary: 'Server setup, patching, hardening, monitoring, backups and troubleshooting for Linux servers.',
-    metaTitle: 'Linux Server Administration Services | Patching, Hardening & Support | YOHOsys',
+    metaTitle: 'Linux Server Administration Services | Patching, Hardening & Support | YOHOSys',
     metaDescription:
       'Managed Linux server administration: setup, patching, security hardening, monitoring, backups and troubleshooting for Ubuntu, Debian, RHEL and Amazon Linux.',
     headline: 'Linux Servers That Are Patched, Hardened and Watched',
@@ -844,12 +844,12 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Dedicated Developers',
     summary: 'Full-time or part-time engineers and small teams who work inside your process and tools.',
-    metaTitle: 'Hire Dedicated Developers & Engineering Teams | YOHOsys',
+    metaTitle: 'Hire Dedicated Developers & Engineering Teams | YOHOSys',
     metaDescription:
       'Dedicated full-stack, mobile, Flutter, FlutterFlow and DevOps engineers who join your team full-time or part-time, with working hours that overlap US time zones.',
     headline: 'Engineers Who Join Your Team, Not Just Your Ticket Queue',
     intro:
-      'When you have a roadmap but not enough people, hiring can take months. We provide dedicated developers and small teams who work in your repositories, channels and sprint process, while YOHOsys handles recruitment, HR and administration.',
+      'When you have a roadmap but not enough people, hiring can take months. We provide dedicated developers and small teams who work in your repositories, channels and sprint process, while YOHOSys handles recruitment, HR and administration.',
     problems: [
       {
         title: 'Hiring is too slow',
@@ -870,7 +870,7 @@ export const services: ServiceDetail[] = [
       { title: 'DevOps & cloud engineers', detail: 'AWS, CI/CD, Linux and Kubernetes engineers for infrastructure work.' },
       { title: 'Dedicated teams', detail: 'Small teams with a lead, developers and QA, owning a product or workstream.' },
       { title: 'Flexible engagements', detail: 'Full-time, part-time or hourly, depending on how much capacity you need.' },
-      { title: 'Ongoing oversight', detail: 'Regular check-ins from YOHOsys on performance and fit, so issues are raised early.' },
+      { title: 'Ongoing oversight', detail: 'Regular check-ins from YOHOSys on performance and fit, so issues are raised early.' },
     ],
     approach: [
       { title: 'Share requirements', detail: 'Tell us the role, skills, time commitment and how your team works.' },
@@ -899,7 +899,7 @@ export const services: ServiceDetail[] = [
       },
       {
         q: 'Who manages the developer day to day?',
-        a: 'You do, through your normal sprint process. YOHOsys handles HR and administration and checks in regularly on performance and fit.',
+        a: 'You do, through your normal sprint process. YOHOSys handles HR and administration and checks in regularly on performance and fit.',
       },
       {
         q: 'What hours do your developers work?',
@@ -915,7 +915,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Application Maintenance & Support',
     summary: 'Bug fixes, upgrades, performance, security updates and ongoing support for live applications.',
-    metaTitle: 'Application Maintenance & Support Services | Bug Fixes & Upgrades | YOHOsys',
+    metaTitle: 'Application Maintenance & Support Services | Bug Fixes & Upgrades | YOHOSys',
     metaDescription:
       'Ongoing maintenance for web and mobile apps: bug fixes, framework and dependency upgrades, performance tuning, security patches and production support.',
     headline: 'Keep Your Live Application Healthy After Launch',

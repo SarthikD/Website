@@ -49,7 +49,7 @@ export default function WhyChooseUs() {
 
       <div className="container-custom mx-auto px-4 lg:px-8 relative z-10">
         <SectionHeading
-          badge="Why YOHOsys"
+          badge="Why YOHOSys"
           title='One Partner From <span class="text-primary-light">First Commit to Production</span>'
           subtitle="How we work matters as much as what we build. Here's what clients can expect."
           light

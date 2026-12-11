@@ -15,7 +15,7 @@ import {
 } from '@/data/hiring';
 
 const url = `${SITE_URL}/hire-developers/`;
-const metaTitle = 'Hire Flutter, Full-Stack, Backend & DevOps Developers | YOHOsys';
+const metaTitle = 'Hire Flutter, Full-Stack, Backend & DevOps Developers | YOHOSys';
 const metaDescription =
   'Hire dedicated Flutter, full-stack, backend, AWS/DevOps and Linux engineers full-time, part-time or hourly. See starting rates, what they include, how selection works and our engagement terms.';
 
@@ -69,7 +69,7 @@ export default function HireDevelopersPage() {
       '@type': 'Service',
       name: 'Dedicated developers',
       url,
-      provider: { '@type': 'Organization', name: 'YOHOsys', url: SITE_URL },
+      provider: { '@type': 'Organization', name: 'YOHOSys', url: SITE_URL },
       areaServed: 'Worldwide',
     },
     {
@@ -115,7 +115,7 @@ export default function HireDevelopersPage() {
             </div>
           </FadeIn>
           <FadeIn delay={0.35}>
-            <ul className="flex flex-wrap gap-x-8 gap-y-3" aria-label="How hiring with YOHOsys works">
+            <ul className="flex flex-wrap gap-x-8 gap-y-3" aria-label="How hiring with YOHOSys works">
               {highlights.map((h) => (
                 <li key={h.text} className="flex items-center gap-2 text-sm font-medium text-foreground">
                   <h.icon size={18} className="text-primary" aria-hidden="true" />

@@ -45,7 +45,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-[72px]">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 no-underline shrink-0">
-            <img src="/logo.svg" alt="YOHOsys logo" className="w-10 h-10 object-contain" />
+            <img src="/logo.svg" alt="YOHOSys logo" className="w-10 h-10 object-contain" />
             <span className="text-lg font-bold text-foreground">
               YOHO<span className="gradient-text">Sys</span>
             </span>

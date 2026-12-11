@@ -9,9 +9,9 @@ import Script from "next/script";
 import { company, contact } from "@/data/company";
 
 /** Site-wide positioning. Pages that set their own metadata override these. */
-const SITE_TITLE = "YOHOsys | Software Development, Cloud & DevOps Partner";
+const SITE_TITLE = "YOHOSys | Software Development, Cloud & DevOps Partner";
 const SITE_DESCRIPTION =
-  "YOHOsys helps startups and growing businesses build, scale and maintain digital products through full-stack engineering, mobile applications, backend integrations and reliable cloud infrastructure.";
+  "YOHOSys helps startups and growing businesses build, scale and maintain digital products through full-stack engineering, mobile applications, backend integrations and reliable cloud infrastructure.";
 
 const inter = Inter({
   variable: "--font-inter",

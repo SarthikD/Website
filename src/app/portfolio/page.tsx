@@ -150,7 +150,7 @@ export default function PortfolioPage() {
           </FadeIn>
           <FadeIn delay={0.2}>
             <p className="text-lg text-muted max-w-2xl leading-relaxed">
-              Each case study covers the business challenge, the constraints, what YOHOsys was responsible for, how it was
+              Each case study covers the business challenge, the constraints, what YOHOSys was responsible for, how it was
               built, and what was delivered. Clients are described by industry unless they have agreed to be named.
             </p>
           </FadeIn>

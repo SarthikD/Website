@@ -25,13 +25,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const legacyTarget = legacyServiceRedirects[slug];
   if (legacyTarget) {
     return {
-      title: 'Page moved | YOHOsys',
+      title: 'Page moved | YOHOSys',
       robots: { index: false, follow: true },
       alternates: { canonical: `${SITE_URL}${legacyTarget.split('#')[0]}` },
     };
   }
   const service = getService(slug);
-  if (!service) return { title: 'Service | YOHOsys' };
+  if (!service) return { title: 'Service | YOHOSys' };
   const url = `${SITE_URL}${serviceHref(slug)}`;
   return {
     title: service.metaTitle,
@@ -75,7 +75,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
       description: service.metaDescription,
       serviceType: service.title,
       url,
-      provider: { '@type': 'Organization', name: 'YOHOsys', url: SITE_URL },
+      provider: { '@type': 'Organization', name: 'YOHOSys', url: SITE_URL },
     },
     {
       '@context': 'https://schema.org',

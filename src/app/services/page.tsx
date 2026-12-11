@@ -9,7 +9,7 @@ import {
 } from '@/data/services';
 
 export const metadata: Metadata = {
-  title: 'Software Development, Cloud & DevOps Services | YOHOsys',
+  title: 'Software Development, Cloud & DevOps Services | YOHOSys',
   description:
     'End-to-end software development and IT services: full-stack web, mobile and backend development, AWS cloud, DevOps, Linux administration, application maintenance and dedicated developers.',
   alternates: { canonical: `${SITE_URL}/services/` },
@@ -34,7 +34,7 @@ export default function ServicesPage() {
           </FadeIn>
           <FadeIn delay={0.2}>
             <p className="text-lg text-muted max-w-2xl leading-relaxed mb-8">
-              From product engineering to cloud infrastructure, YOHOsys helps businesses launch, improve and operate
+              From product engineering to cloud infrastructure, YOHOSys helps businesses launch, improve and operate
               reliable digital solutions.
             </p>
           </FadeIn>

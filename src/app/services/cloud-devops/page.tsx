@@ -13,7 +13,7 @@ import { SITE_URL, getDivision, getService, serviceHref, servicesInDivision } fr
 const division = getDivision('cloud');
 const url = `${SITE_URL}${serviceHref('cloud-devops')}`;
 
-const metaTitle = 'Cloud & DevOps Services | AWS, CI/CD, Linux & Infrastructure | YOHOsys';
+const metaTitle = 'Cloud & DevOps Services | AWS, CI/CD, Linux & Infrastructure | YOHOSys';
 const metaDescription =
   'Cloud and DevOps engineering: AWS architecture and migration, Linux administration, CI/CD, infrastructure as code, containers, monitoring, backups and security hardening.';
 
@@ -131,7 +131,7 @@ export default function CloudDevopsPage() {
       description: metaDescription,
       serviceType: 'Cloud and DevOps engineering',
       url,
-      provider: { '@type': 'Organization', name: 'YOHOsys', url: SITE_URL },
+      provider: { '@type': 'Organization', name: 'YOHOSys', url: SITE_URL },
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         name: 'Cloud & DevOps Services',

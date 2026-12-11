@@ -143,7 +143,7 @@ export const roleProfiles: RoleProfile[] = [
 export const priceIncludes = [
   'The engineer’s time for the hours in your engagement model',
   'Recruitment, payroll, benefits, equipment and HR',
-  'A YOHOsys account contact and regular check-ins on performance and fit',
+  'A YOHOSys account contact and regular check-ins on performance and fit',
 ];
 
 export const priceExcludes = [
@@ -243,7 +243,7 @@ export const hiringFaqs = [
   },
   {
     q: 'Who manages the developer day to day?',
-    a: 'You do, through your normal sprint process. YOHOsys handles HR and administration and checks in regularly on performance and fit.',
+    a: 'You do, through your normal sprint process. YOHOSys handles HR and administration and checks in regularly on performance and fit.',
   },
   {
     q: 'What hours do your developers work?',

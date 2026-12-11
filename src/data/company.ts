@@ -23,7 +23,7 @@ export interface CompanyFact {
 }
 
 export const company = {
-  name: 'YOHOsys',
+  name: 'YOHOSys',
   /** legal founding year, e.g. 2018. null until confirmed against incorporation records and LinkedIn. */
   foundedYear: null as number | null,
   headquarters: 'Tysons Corner, Virginia, USA',

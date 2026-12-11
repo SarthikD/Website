@@ -57,11 +57,11 @@ export default function Footer() {
             <Link href="/" className="flex items-center gap-2 no-underline mb-6">
               <img src="/logo.svg" alt="YOHOSys logo" className="w-10 h-10 object-contain" />
               <span className="text-xl font-bold text-white">
-                YOHO<span className="text-primary-light">Sys</span>
+                YOHOS<span className="text-primary-light">ys</span>
               </span>
             </Link>
             <p className="text-gray-400 mb-6 max-w-sm leading-relaxed">
-              YOHOsys builds, runs and supports software for growing businesses: web and mobile products, cloud and
+              YOHOSys builds, runs and supports software for growing businesses: web and mobile products, cloud and
               DevOps infrastructure, and dedicated engineering teams.
             </p>
             <address className="space-y-3 not-italic">

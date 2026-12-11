@@ -2,7 +2,7 @@
  * Portfolio case studies: the single source for the homepage "Featured Work" section and /portfolio.
  *
  * Every case study follows the same format:
- *   client & industry → business challenge & constraints → YOHOsys role & work delivered
+ *   client & industry → business challenge & constraints → YOHOSys role & work delivered
  *   → architecture & technology → visual → outcome → CTA ("Have a similar challenge? Talk to our team.")
  *
  * Content rules:
@@ -57,7 +57,7 @@ export interface PortfolioCaseStudy {
   summary: string;
   challenge: string;
   constraints: string[];
-  /** YOHOsys's role on the engagement */
+  /** YOHOSys's role on the engagement */
   role: string;
   delivered: string[];
   architecture: string;
