@@ -10,6 +10,8 @@ import {
   CheckCircle2,
   GitBranch,
   Terminal,
+  BrainCircuit,
+  Palette,
 } from 'lucide-react';
 import FadeIn from '../FadeIn';
 import { useBooking } from '../BookingProvider';
@@ -18,7 +20,9 @@ const capabilities = [
   { icon: Code2, label: 'Full-stack web' },
   { icon: Smartphone, label: 'Mobile apps' },
   { icon: Server, label: 'Backend & APIs' },
+  { icon: BrainCircuit, label: 'AI/ML features' },
   { icon: Cloud, label: 'AWS, DevOps & Linux' },
+  { icon: Palette, label: 'UI/UX design' },
 ];
 
 const pipeline = [
@@ -49,7 +53,7 @@ export default function Hero() {
           <div>
             <FadeIn>
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20 mb-6">
-                Software Development · Cloud · DevOps
+                Software · AI/ML · Cloud · DevOps
               </span>
             </FadeIn>
 
@@ -64,7 +68,7 @@ export default function Hero() {
               <p className="text-lg text-muted leading-relaxed mb-8 max-w-xl">
                 We help startups and growing businesses build, scale and maintain digital
                 products through full-stack engineering, mobile applications, backend
-                integrations and reliable cloud infrastructure.
+                integrations, AI/ML features and reliable cloud infrastructure.
               </p>
             </FadeIn>
 

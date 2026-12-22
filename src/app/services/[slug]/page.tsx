@@ -20,6 +20,10 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
+/** Lowercases a title for use mid-sentence, keeping acronyms and names such as AI/ML, AWS, DevOps and Linux. */
+const inSentence = (title: string) =>
+  title.replace(/\b(?!Linux\b)[A-Z][a-z]+\b/g, (word) => word.toLowerCase());
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const legacyTarget = legacyServiceRedirects[slug];
@@ -75,7 +79,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
       description: service.metaDescription,
       serviceType: service.title,
       url,
-      provider: { '@type': 'Organization', name: 'YOHOSys', url: SITE_URL },
+      provider: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'YOHOSys', url: `${SITE_URL}/` },
     },
     {
       '@context': 'https://schema.org',
@@ -335,7 +339,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto px-4 lg:px-8">
           <div className="rounded-3xl bg-gradient-to-br from-primary/5 via-white to-blue-50 border border-primary/10 p-8 md:p-12 text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Talk to us about {service.title.toLowerCase()}</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Talk to us about {inSentence(service.title)}</h2>
             <p className="text-muted max-w-2xl mx-auto mb-8">
               Tell us where you are today and what you need. You get a practical recommendation and a written estimate,
               with no obligation.

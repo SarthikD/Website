@@ -1,10 +1,10 @@
 import {
   Code2, Cloud, Users, Globe, Smartphone, Server, Zap, CloudCog, GitBranch, Terminal, Wrench,
-  UserPlus, Palette, TestTube,
+  UserPlus, Palette, TestTube, BrainCircuit,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
-export const SITE_URL = 'https://yohosys.com';
+export const SITE_URL = 'https://www.yohosys.com';
 
 export type DivisionId = 'software' | 'cloud' | 'support';
 
@@ -70,7 +70,7 @@ export const divisions: Division[] = [
       'Mobile apps',
       'Flutter & FlutterFlow',
       'Backend & API development',
-      'AI integrations',
+      'AI/ML development',
     ],
     cta: { label: 'Book a Free Consultation', kind: 'booking' },
     icon: Code2,
@@ -169,6 +169,12 @@ const betterfits: CaseStudy = {
   stack: ['FlutterFlow', 'AI'],
   href: 'https://apps.apple.com/us/app/betterfits/id1640318479',
 };
+const pureBites: CaseStudy = {
+  name: 'PureBites',
+  context: 'AI app that helps people with Celiac disease eat out safely.',
+  work: 'Automatic restaurant menu analysis, a Celiac Safety Score, a map of verified safe locations and an AI chatbot for gluten guidance.',
+  stack: ['FlutterFlow', 'OpenAI', 'Google Maps'],
+};
 const wun: CaseStudy = {
   name: 'WUN',
   context: 'Creator-first platform for musicians and artists.',
@@ -185,9 +191,9 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Full-Stack Web Development',
     summary: 'Custom web platforms, portals and SaaS products built end to end with React, Next.js and Node.js.',
-    metaTitle: 'Full-Stack Web Development Services | React, Next.js & Node.js | YOHOSys',
+    metaTitle: 'Full-Stack Web Development | React, Next.js | YOHOSys',
     metaDescription:
-      'Custom web platforms, SaaS products and internal tools built with React, Next.js, Node.js and PostgreSQL. Frontend, backend, database and deployment from one team.',
+      'Custom web platforms, SaaS products and internal tools built with React, Next.js, Node.js and PostgreSQL. Frontend, backend, database and deployment.',
     headline: 'Custom Web Platforms, Built End to End',
     intro:
       'When off-the-shelf software no longer fits how your business works, we design and build the web application you need: the interface your users see, the backend and database behind it, and the cloud setup it runs on. One team owns the whole stack, so nothing falls between a frontend agency and a backend contractor.',
@@ -256,7 +262,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Mobile App Development',
     summary: 'iOS and Android apps built with Flutter or FlutterFlow, from first release through App Store updates.',
-    metaTitle: 'Mobile App Development Services | iOS, Android & Flutter | YOHOSys',
+    metaTitle: 'Mobile App Development | iOS, Android & Flutter | YOHOSys',
     metaDescription:
       'iOS and Android app development with Flutter and FlutterFlow: design, backend integrations, App Store and Google Play release, and post-launch support.',
     headline: 'iOS and Android Apps, From Idea to App Store',
@@ -327,7 +333,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Backend & API Development',
     summary: 'APIs, integrations, authentication, AI features and the server-side systems your apps depend on.',
-    metaTitle: 'Backend & API Development Services | Node.js, REST & GraphQL | YOHOSys',
+    metaTitle: 'Backend & API Development Services | YOHOSys',
     metaDescription:
       'API design, third-party integrations, authentication, databases, AI integrations and server-side systems built with Node.js, PostgreSQL, REST and GraphQL.',
     headline: 'APIs and Backend Systems Your Products Can Rely On',
@@ -403,8 +409,83 @@ export const services: ServiceDetail[] = [
         a: 'Yes. We can produce an OpenAPI specification, example requests and a test suite for an existing API, which is usually the first step before improving it.',
       },
     ],
-    related: ['full-stack-development', 'aws-cloud-services', 'devops-services'],
+    related: ['full-stack-development', 'ai-ml-development', 'aws-cloud-services'],
     icon: Server,
+  },
+  {
+    slug: 'ai-ml-development',
+    division: 'software',
+    tier: 'primary',
+    title: 'AI/ML Development',
+    summary: 'AI assistants, document search, LLM features and machine learning models built into your product.',
+    metaTitle: 'AI/ML Development Services | LLM, RAG & ML | YOHOSys',
+    metaDescription:
+      'AI and machine learning development: chatbots and assistants, RAG search over your own data, document processing, custom models and production monitoring.',
+    headline: 'AI Features That Work in Production, Not Just in a Demo',
+    intro:
+      'A promising AI demo is quick to build. Making it accurate on your own data, affordable to run and safe to put in front of customers takes engineering. We build LLM features and machine learning models into web apps, mobile apps and internal tools, and measure how well they work before and after launch.',
+    problems: [
+      {
+        title: 'Your team spends hours on repetitive reading and typing',
+        detail: 'Documents, emails or support requests are read, sorted and re-entered by hand, and the volume keeps growing.',
+      },
+      {
+        title: 'Your AI prototype is not ready for customers',
+        detail: 'It works in a demo, but answers are inconsistent, costs are unclear and nobody can say how accurate it is.',
+      },
+      {
+        title: 'People cannot find answers in your own data',
+        detail: 'Knowledge is spread across documents, tickets and databases, and general-purpose chatbots know nothing about it.',
+      },
+    ],
+    scope: [
+      { title: 'AI assistants & chatbots', detail: 'Assistants for customers or staff that answer from approved content and hand over to a person when needed.' },
+      { title: 'Search over your data (RAG)', detail: 'Retrieval pipelines that find the right passages in your documents and databases, with links back to the source.' },
+      { title: 'Document & image processing', detail: 'Extracting, classifying and summarizing information from PDFs, forms, emails and photos.' },
+      { title: 'Machine learning models', detail: 'Classification, prediction and recommendation models trained on your data, where a ready-made model is not enough.' },
+      { title: 'AI in existing apps', detail: 'LLM and ML features added to your current web or mobile app through a secure backend.' },
+      { title: 'Evaluation & monitoring', detail: 'Test sets, quality checks, usage limits, and tracking of accuracy, response time and cost.' },
+    ],
+    approach: [
+      { title: 'Pick the use case', detail: 'We choose one narrow, valuable problem and agree how success will be measured.' },
+      { title: 'Check the data', detail: 'We review what data you have, its quality, and any privacy limits on how it can be used.' },
+      { title: 'Prototype & evaluate', detail: 'A small working version tested on real examples, so you can decide whether to continue.' },
+      { title: 'Build for production', detail: 'Integration with your app, access control, guardrails, logging and human review where results affect customers.' },
+      { title: 'Launch & improve', detail: 'Gradual rollout, with quality and cost monitored and prompts or models updated as usage grows.' },
+    ],
+    tech: ['Python', 'TensorFlow', 'OpenAI', 'Claude', 'Gemini', 'Vector Databases', 'Node.js', 'PostgreSQL', 'AWS', 'Docker'],
+    caseStudies: [pureBites, betterfits],
+    deliverables: [
+      'Working AI feature integrated into your application',
+      'Source code, prompts and any trained models in your own accounts',
+      'Evaluation test set with measured results',
+      'Monitoring for quality, usage and cost',
+      'Documentation covering data flow, limits and maintenance',
+    ],
+    faqs: [
+      {
+        q: 'Do we need to train our own model?',
+        a: 'Usually not. Many use cases work well with an existing model connected to your data. We suggest training or fine-tuning only when testing shows that a ready-made model is not accurate, fast or affordable enough.',
+      },
+      {
+        q: 'Which AI models do you work with?',
+        a: 'We work with commercial models such as OpenAI, Claude and Gemini, and build custom models in Python. We compare options on your own examples and choose based on quality, cost, speed and data requirements.',
+      },
+      {
+        q: 'Is our data safe?',
+        a: 'We agree what data may be sent to a model provider before building anything. Requests go through your backend rather than the client app, sensitive fields can be removed first, and provider data-retention terms are reviewed with you.',
+      },
+      {
+        q: 'How do you deal with wrong answers?',
+        a: 'No AI system is right every time. We reduce errors by grounding answers in your content, testing against real examples and limiting what the system may do, and we add human review where a mistake would matter.',
+      },
+      {
+        q: 'What does an AI feature cost to run?',
+        a: 'It depends on the model, the number of requests and how much text or how many images each one processes. We estimate running costs during the prototype and set usage limits before launch.',
+      },
+    ],
+    related: ['backend-development', 'full-stack-development', 'dedicated-developers'],
+    icon: BrainCircuit,
   },
   {
     slug: 'flutterflow-development',
@@ -412,9 +493,9 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'FlutterFlow Development',
     summary: 'FlutterFlow apps for MVPs and businesses, extended with custom Flutter code where needed.',
-    metaTitle: 'FlutterFlow Development Services | FlutterFlow Experts | YOHOSys',
+    metaTitle: 'FlutterFlow Development Services | YOHOSys',
     metaDescription:
-      'FlutterFlow app development for MVPs, internal tools and production apps: custom code, Firebase and Supabase backends, integrations and full code export.',
+      'FlutterFlow app development for MVPs, internal tools and production apps: custom code, Firebase and Supabase backends, integrations and code export.',
     headline: 'FlutterFlow Apps That Hold Up in Production',
     intro:
       'FlutterFlow lets you ship mobile and web apps quickly, but production apps need more than drag-and-drop: custom code, clean data models, secure backends and a plan for when you outgrow the visual builder. We have shipped FlutterFlow apps across wellness, mobility, real estate and creator platforms, and know where the platform’s limits are.',
@@ -479,7 +560,7 @@ export const services: ServiceDetail[] = [
     tier: 'supporting',
     title: 'UI/UX Design',
     summary: 'Research-based product design, prototypes and design systems, ready for development.',
-    metaTitle: 'UI/UX Design Services | Product Design & Prototyping | YOHOSys',
+    metaTitle: 'UI/UX Design Services | Product Design | YOHOSys',
     metaDescription:
       'UI/UX design for web and mobile products: user research, wireframes, Figma prototypes, design systems and developer-ready handoff.',
     headline: 'Product Design That Developers Can Build',
@@ -623,7 +704,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'AWS Cloud Services',
     summary: 'AWS architecture, migration, hosting, security and cost optimization, plus ongoing management.',
-    metaTitle: 'AWS Cloud Services | Architecture, Migration & Cost Optimization | YOHOSys',
+    metaTitle: 'AWS Cloud Services | Architecture & Migration | YOHOSys',
     metaDescription:
       'AWS architecture, migration, managed hosting, security reviews and cost optimization for startups and growing businesses, with ongoing AWS management.',
     headline: 'AWS Infrastructure That Is Secure, Documented and Sized Right',
@@ -700,7 +781,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'DevOps Services',
     summary: 'CI/CD, Docker, Kubernetes, Terraform and monitoring that make releases routine.',
-    metaTitle: 'DevOps Services | CI/CD, Docker, Kubernetes & Terraform | YOHOSys',
+    metaTitle: 'DevOps Services | CI/CD, Docker, Kubernetes | YOHOSys',
     metaDescription:
       'DevOps consulting and implementation: CI/CD pipelines, Docker and Kubernetes, Terraform infrastructure as code, monitoring and release automation.',
     headline: 'Make Releases Routine, Not Risky',
@@ -771,7 +852,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Linux Server Administration',
     summary: 'Server setup, patching, hardening, monitoring, backups and troubleshooting for Linux servers.',
-    metaTitle: 'Linux Server Administration Services | Patching, Hardening & Support | YOHOSys',
+    metaTitle: 'Linux Server Administration Services | YOHOSys',
     metaDescription:
       'Managed Linux server administration: setup, patching, security hardening, monitoring, backups and troubleshooting for Ubuntu, Debian, RHEL and Amazon Linux.',
     headline: 'Linux Servers That Are Patched, Hardened and Watched',
@@ -844,9 +925,9 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Dedicated Developers',
     summary: 'Full-time or part-time engineers and small teams who work inside your process and tools.',
-    metaTitle: 'Hire Dedicated Developers & Engineering Teams | YOHOSys',
+    metaTitle: 'Hire Dedicated Developers & Teams | YOHOSys',
     metaDescription:
-      'Dedicated full-stack, mobile, Flutter, FlutterFlow and DevOps engineers who join your team full-time or part-time, with working hours that overlap US time zones.',
+      'Dedicated full-stack, Flutter, FlutterFlow, AI/ML and DevOps engineers who join your team full-time or part-time, with overlap with US time zones.',
     headline: 'Engineers Who Join Your Team, Not Just Your Ticket Queue',
     intro:
       'When you have a roadmap but not enough people, hiring can take months. We provide dedicated developers and small teams who work in your repositories, channels and sprint process, while YOHOSys handles recruitment, HR and administration.',
@@ -867,6 +948,7 @@ export const services: ServiceDetail[] = [
     scope: [
       { title: 'Full-stack developers', detail: 'React, Next.js and Node.js engineers for web platforms and APIs.' },
       { title: 'Mobile developers', detail: 'Flutter and FlutterFlow developers for iOS, Android and web apps.' },
+      { title: 'AI/ML engineers', detail: 'Engineers for LLM features, RAG pipelines and machine learning models in production.' },
       { title: 'DevOps & cloud engineers', detail: 'AWS, CI/CD, Linux and Kubernetes engineers for infrastructure work.' },
       { title: 'Dedicated teams', detail: 'Small teams with a lead, developers and QA, owning a product or workstream.' },
       { title: 'Flexible engagements', detail: 'Full-time, part-time or hourly, depending on how much capacity you need.' },
@@ -879,7 +961,7 @@ export const services: ServiceDetail[] = [
       { title: 'Onboard', detail: 'Access, tools and a kickoff with your team, so the developer is productive quickly.' },
       { title: 'Deliver & review', detail: 'The developer works in your sprints; we check in regularly on performance and fit.' },
     ],
-    tech: ['React', 'Next.js', 'Node.js', 'Flutter', 'FlutterFlow', 'AWS', 'Docker', 'Terraform'],
+    tech: ['React', 'Next.js', 'Node.js', 'Python', 'Flutter', 'FlutterFlow', 'OpenAI / Gemini APIs', 'AWS', 'Docker', 'Terraform'],
     caseStudies: [],
     deliverables: [
       'Developer profiles matched to your requirements',
@@ -915,7 +997,7 @@ export const services: ServiceDetail[] = [
     tier: 'primary',
     title: 'Application Maintenance & Support',
     summary: 'Bug fixes, upgrades, performance, security updates and ongoing support for live applications.',
-    metaTitle: 'Application Maintenance & Support Services | Bug Fixes & Upgrades | YOHOSys',
+    metaTitle: 'Application Maintenance & Support Services | YOHOSys',
     metaDescription:
       'Ongoing maintenance for web and mobile apps: bug fixes, framework and dependency upgrades, performance tuning, security patches and production support.',
     headline: 'Keep Your Live Application Healthy After Launch',
@@ -991,7 +1073,8 @@ export const legacyServiceRedirects: Record<string, string> = {
 export const serviceFinder: { need: string; slug: string }[] = [
   { need: 'We need a new web platform, portal or SaaS product', slug: 'full-stack-development' },
   { need: 'We need an iOS and Android app', slug: 'mobile-app-development' },
-  { need: 'Our app needs APIs, integrations or AI features', slug: 'backend-development' },
+  { need: 'Our app needs APIs, integrations or a stronger backend', slug: 'backend-development' },
+  { need: 'We want to add AI features or automate manual work', slug: 'ai-ml-development' },
   { need: 'Our AWS bill is rising, or our account needs an owner', slug: 'aws-cloud-services' },
   { need: 'Deployments are manual and risky', slug: 'devops-services' },
   { need: 'Our Linux servers need patching, hardening or monitoring', slug: 'linux-administration' },

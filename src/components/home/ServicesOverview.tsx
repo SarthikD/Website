@@ -13,7 +13,8 @@ const divisions = [
     services: [
       { name: 'Full-stack web applications', href: '/services/full-stack-development/' },
       { name: 'iOS & Android apps (Flutter, FlutterFlow)', href: '/services/mobile-app-development/' },
-      { name: 'Backend, APIs, integrations & AI features', href: '/services/backend-development/' },
+      { name: 'Backend, APIs & integrations', href: '/services/backend-development/' },
+      { name: 'AI/ML features & models', href: '/services/ai-ml-development/' },
       { name: 'UI/UX design', href: '/services/ui-ux-design/' },
       { name: 'QA & test automation', href: '/services/qa-testing/' },
     ],

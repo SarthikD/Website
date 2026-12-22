@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import {
-  ArrowRight, CheckCircle2, ChevronDown, CircleSlash, Clock, Code2, FileText, Info, Server, ShieldCheck,
-  Smartphone, Terminal, UserCheck, Users, Layers,
+  ArrowRight, BrainCircuit, CheckCircle2, ChevronDown, CircleSlash, Clock, Code2, FileText, Info, Server, ShieldCheck,
+  Smartphone, Terminal, UserCheck, Users, Layers, Braces, Building2, Database, Globe, Plug, Webhook, Workflow,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import FadeIn from '@/components/FadeIn';
@@ -15,9 +16,9 @@ import {
 } from '@/data/hiring';
 
 const url = `${SITE_URL}/hire-developers/`;
-const metaTitle = 'Hire Flutter, Full-Stack, Backend & DevOps Developers | YOHOSys';
+const metaTitle = 'Hire Flutter, Full-Stack, AI/ML & DevOps Developers | YOHOSys';
 const metaDescription =
-  'Hire dedicated Flutter, full-stack, backend, AWS/DevOps and Linux engineers full-time, part-time or hourly. See starting rates, what they include, how selection works and our engagement terms.';
+  'Hire dedicated Flutter, full-stack, backend, AI/ML, DevOps and Linux engineers, full-time, part-time or hourly. See roles, what the price covers and terms.';
 
 export const metadata: Metadata = {
   title: metaTitle,
@@ -40,6 +41,7 @@ const roleStyles: Record<string, RoleStyle> = {
   flutter: { icon: Smartphone, gradient: 'from-blue-600 to-indigo-600', tint: 'bg-blue-50', text: 'text-blue-700' },
   'full-stack': { icon: Layers, gradient: 'from-purple-600 to-violet-600', tint: 'bg-purple-50', text: 'text-purple-700' },
   backend: { icon: Code2, gradient: 'from-fuchsia-600 to-pink-600', tint: 'bg-fuchsia-50', text: 'text-fuchsia-700' },
+  'ai-ml': { icon: BrainCircuit, gradient: 'from-orange-600 to-red-600', tint: 'bg-orange-50', text: 'text-orange-700' },
   devops: { icon: Server, gradient: 'from-teal-600 to-emerald-600', tint: 'bg-teal-50', text: 'text-teal-700' },
   linux: { icon: Terminal, gradient: 'from-slate-700 to-gray-900', tint: 'bg-slate-100', text: 'text-slate-700' },
 };
@@ -54,10 +56,98 @@ const highlights = [
   { icon: ShieldCheck, text: 'You own the code' },
 ];
 
-const expertise = [
-  'Next.js', 'React', 'Node.js', 'Python', 'Go', 'TypeScript', 'OpenAI / Gemini APIs', 'Vector Databases',
-  'Flutter / Dart', 'FlutterFlow', 'Firebase', 'Supabase', 'AWS', 'Google Cloud', 'Azure', 'Docker',
-  'Kubernetes', 'Terraform', 'CI / CD Pipelines', 'Linux', 'PostgreSQL', 'MongoDB', 'Redis', 'GraphQL', 'Stripe',
+interface ExpertiseGroup {
+  title: string;
+  icon: LucideIcon;
+  gradient: string;
+  /** `src` is a logo in /public; technologies without one use a generic icon */
+  technologies: { name: string; src?: string; icon?: LucideIcon }[];
+}
+
+/**
+ * Colours match the role cards above where a group maps to a role.
+ * Only list services the team has worked with. Twilio and Agora logos exist in /public but are not confirmed yet.
+ */
+const expertise: ExpertiseGroup[] = [
+  {
+    title: 'Web & Mobile',
+    icon: Globe,
+    gradient: roleStyles['full-stack'].gradient,
+    technologies: [
+      { name: 'React', src: '/ic_react.svg' },
+      { name: 'Next.js', src: '/ic_nextjs.svg' },
+      { name: 'TypeScript', icon: Braces },
+      { name: 'Flutter / Dart', src: '/ic_flutter.svg' },
+      { name: 'FlutterFlow', src: '/ic_flutter-flow.svg' },
+      { name: 'iOS', src: '/ic_apple.svg' },
+      { name: 'Android', src: '/ic_android.svg' },
+    ],
+  },
+  {
+    title: 'Backend & APIs',
+    icon: Code2,
+    gradient: roleStyles.backend.gradient,
+    technologies: [
+      { name: 'Node.js', src: '/ic_nodejs.svg' },
+      { name: 'Nest.js', src: '/ic_nestjs.svg' },
+      { name: 'Python', src: '/ic_python.svg' },
+      { name: 'Java', src: '/ic_java.svg' },
+      { name: 'REST APIs', src: '/ic_rest-api.svg' },
+      { name: 'GraphQL', src: '/ic_graphql.svg' },
+      { name: 'WebSocket', src: '/ic_websocket.svg' },
+    ],
+  },
+  {
+    title: 'AI/ML',
+    icon: BrainCircuit,
+    gradient: roleStyles['ai-ml'].gradient,
+    technologies: [
+      { name: 'OpenAI', src: '/ic_chatgpt.svg' },
+      { name: 'Claude', src: '/ic_claude.svg' },
+      { name: 'Gemini', src: '/ic_gemini.svg' },
+      { name: 'TensorFlow', src: '/ic_tensorflow.svg' },
+      { name: 'Vector Databases', icon: Database },
+    ],
+  },
+  {
+    title: 'Cloud & DevOps',
+    icon: Server,
+    gradient: roleStyles.devops.gradient,
+    technologies: [
+      { name: 'AWS', src: '/ic_aws.svg' },
+      { name: 'Google Cloud', src: '/ic_gcp.svg' },
+      { name: 'Azure', src: '/ic_azure.svg' },
+      { name: 'Docker', src: '/ic_docker.svg' },
+      { name: 'Kubernetes', src: '/ic_kubernates.svg' },
+      { name: 'Terraform', src: '/ic_terraform.svg' },
+      { name: 'CI/CD', icon: Workflow },
+      { name: 'Linux', icon: Terminal },
+    ],
+  },
+  {
+    title: 'Databases & Storage',
+    icon: Database,
+    gradient: roleStyles.linux.gradient,
+    technologies: [
+      { name: 'PostgreSQL', src: '/ic_postgresql.svg' },
+      { name: 'MongoDB', src: '/ic_mongodb.svg' },
+      { name: 'Redis', icon: Database },
+      { name: 'Firebase', src: '/ic_firebase.svg' },
+      { name: 'Supabase', src: '/ic_supabase.svg' },
+    ],
+  },
+  {
+    title: 'Third-Party Integrations',
+    icon: Plug,
+    gradient: 'from-sky-500 to-cyan-600',
+    technologies: [
+      { name: 'Stripe', src: '/ic_stripe.svg' },
+      { name: 'Razorpay', src: '/ic_razorpay.svg' },
+      { name: 'Google Maps', src: '/ic_google-map.svg' },
+      { name: 'CRMs & ERPs', icon: Building2 },
+      { name: 'Webhooks', icon: Webhook },
+    ],
+  },
 ];
 
 export default function HireDevelopersPage() {
@@ -69,7 +159,7 @@ export default function HireDevelopersPage() {
       '@type': 'Service',
       name: 'Dedicated developers',
       url,
-      provider: { '@type': 'Organization', name: 'YOHOSys', url: SITE_URL },
+      provider: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'YOHOSys', url: `${SITE_URL}/` },
       areaServed: 'Worldwide',
     },
     {
@@ -103,7 +193,7 @@ export default function HireDevelopersPage() {
           </FadeIn>
           <FadeIn delay={0.2}>
             <p className="text-lg text-muted max-w-3xl leading-relaxed mb-8">
-              Flutter, full-stack, backend, AWS/DevOps and Linux engineers, full-time, part-time or hourly. You review
+              Flutter, full-stack, backend, AI/ML, AWS/DevOps and Linux engineers, full-time, part-time or hourly. You review
               profiles, interview candidates and agree terms in writing before anyone starts. We handle recruitment,
               payroll and HR.
             </p>
@@ -348,18 +438,48 @@ export default function HireDevelopersPage() {
       </section>
 
       {/* Expertise */}
-      <section className="section-padding bg-white">
+      <section id="expertise" className="section-padding bg-white">
         <div className="container-custom mx-auto px-4 lg:px-8">
-          <SectionHeading badge="Tech Expertise" title="Technologies Our Engineers Work With" />
-          <FadeIn>
-            <ul className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
-              {expertise.map((tech) => (
-                <li key={tech} className="px-5 py-2.5 bg-surface rounded-xl text-sm font-medium text-foreground border border-gray-100">
-                  {tech}
-                </li>
-              ))}
-            </ul>
-          </FadeIn>
+          <SectionHeading
+            badge="Tech Expertise"
+            title='Technologies Our <span class="gradient-text">Engineers Work With</span>'
+            subtitle="Grouped by area, so you can quickly check your stack. If something you use is missing, ask us on the hiring call."
+          />
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {expertise.map((group, i) => (
+              <FadeIn key={group.title} delay={(i % 3) * 0.1} className="h-full">
+                <article className="h-full rounded-3xl bg-white border border-gray-100 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                  <div className="flex items-center gap-4 mb-6">
+                    <div
+                      className={`w-12 h-12 rounded-2xl bg-gradient-to-br ${group.gradient} flex items-center justify-center shrink-0`}
+                      aria-hidden="true"
+                    >
+                      <group.icon size={24} className="text-white" />
+                    </div>
+                    <h3 className="text-lg font-bold text-foreground">{group.title}</h3>
+                  </div>
+                  <ul className="flex flex-wrap gap-2.5" aria-label={`${group.title} technologies`}>
+                    {group.technologies.map((tech) => {
+                      const TechIcon = tech.icon ?? Code2;
+                      return (
+                        <li
+                          key={tech.name}
+                          className="flex items-center gap-2 px-3 py-2 bg-surface rounded-xl text-sm font-medium text-foreground border border-gray-100"
+                        >
+                          {tech.src ? (
+                            <Image src={tech.src} alt="" width={20} height={20} className="w-5 h-5 object-contain shrink-0" />
+                          ) : (
+                            <TechIcon size={18} className="text-muted shrink-0" aria-hidden="true" />
+                          )}
+                          {tech.name}
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </article>
+              </FadeIn>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -4,7 +4,7 @@ import SectionHeading from '../SectionHeading';
 const faqs = [
   {
     q: 'What kinds of projects do you take on?',
-    a: 'Full-stack web applications, iOS and Android apps, backend and API integrations, and cloud work: AWS architecture, migrations, CI/CD and Linux server administration. We also maintain products that other teams built.',
+    a: 'Full-stack web applications, iOS and Android apps, backend and API integrations, AI/ML features, and cloud work: AWS architecture, migrations, CI/CD and Linux server administration. We also maintain products that other teams built.',
   },
   {
     q: 'Can you manage our AWS or Linux servers without building anything new?',

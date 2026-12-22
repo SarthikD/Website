@@ -112,6 +112,19 @@ export const roleProfiles: RoleProfile[] = [
     fullTimeFrom: null,
   },
   {
+    id: 'ai-ml',
+    title: 'AI/ML Engineer',
+    summary: 'Builds AI features and machine learning models, and keeps them working in production.',
+    responsibilities: [
+      'Build LLM features such as chatbots, assistants and document search',
+      'Set up retrieval (RAG) pipelines over your own data',
+      'Prepare data, then train or fine-tune models where needed',
+      'Deploy models behind APIs and track quality, latency and cost',
+    ],
+    skills: ['Python', 'OpenAI / Gemini APIs', 'RAG', 'Vector Databases', 'TensorFlow'],
+    fullTimeFrom: null,
+  },
+  {
     id: 'devops',
     title: 'AWS / DevOps Engineer',
     summary: 'Runs your cloud infrastructure and the pipelines that ship code to it.',

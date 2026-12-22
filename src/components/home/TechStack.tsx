@@ -91,7 +91,7 @@ const groups: Group[] = [
   },
   {
     id: 'ai',
-    name: 'AI Integration',
+    name: 'AI/ML',
     division: 'Software & Product Engineering',
     icon: Sparkles,
     technologies: [
